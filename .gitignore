@@ -84,4 +84,4 @@ frontend/dist/
 frontend/.cache/
 
 # OpenCode
-.opencode/node_modules/
+.opencode/
