@@ -1,0 +1,401 @@
+﻿Synoptic Breast 
+Imaging Report 
+Guideline
+
+2023
+
+Synoptic Breast Imaging Report Guideline 
+
+Version:  
+Approved by: 
+Date of approval: 
+
+1.0 
+Faculty of Clinical Radiology Council 
+25 August 2023 
+
+1. 
+
+INTRODUCTION 
+
+1.1  Purpose 
+
+The updated Synoptic Breast Imaging Report (SBIR) is a lesion-based structured report that uses the 
+standardised lexicon of the American College of Radiology (ACR) Breast Imaging-Reporting and Data 
+System (BI-RADS 庐)(1) to communicate a patient鈥檚 breast imaging results to the referrer. The report 
+includes a final assessment category and offers evidence-based management recommendations.  
+
+1.2  Scope 
+
+The synoptic breast imaging report guideline aims to improve communication by using standardised 
+lesion descriptors, correlating imaging findings with clinical findings, providing an imaging diagnosis 
+and conveying the level of concern regarding a lesion through use of a classification system based on 
+clinical management. 
+
+Synoptic reporting has been shown to improve the content and completeness of reports, reduce the 
+risk of misinterpretation of findings, improve communication between referring clinicians and 
+radiologists and facilitate the transfer of information to databases for quality improvement activities 
+and audit(2-4).  
+
+The report is lesion based, listing the characteristics of each lesion according to imaging modalities 
+used. The radiologist offers one classification finding per lesion, followed by an overall management 
+recommendation. 
+
+1.3  Background 
+
+In 2007, the NBCC in collaboration with the Royal Australian and New Zealand College of 
+Radiologists developed Breast imaging: a guide for practice with the aim of optimising early and 
+accurate diagnosis of breast abnormalities(5). This guide provided recommendations and suggestions 
+to improve the effectiveness and efficiency of the process of referral to breast imaging services and 
+the reporting of breast imaging results.  
+
+Since publication of the first guide, there have been significant changes in the way in which breast 
+density is reported, and a strong move internationally towards use of the American College of 
+Radiologists Breast Imaging and Reporting Data System (BI-RADS庐)(6, 7).  
+
+The BI-RADS system uses a standardised set of lesion descriptors (lexicon) for each imaging 
+modality and a classification system based on clinical management. Use of this system will facilitate 
+audit, sharing and mining of data, which is becoming increasingly important as we implement the use 
+of artificial intelligence and practice precision medicine. 
+
+BI-RADS庐 Lexicon 
+A free downloadable reference guide to the lexicon is available here(8): 
+https://www.acr.org/-/media/ACR/Files/RADS/BI-RADS/BIRADS-Reference-Card.pdf 
+
+Synoptic Breast Imaging Report Guideline 
+漏 The Royal Australian and New Zealand College of Radiologists庐 
+August 2023 
+
+Page 1 of 5 
+
+ 
+  
+ 
+ 
+2.  GUIDELINE   
+
+Table 1. BI-RADS庐 Assessment Categories(9) 
+
+Category 
+0 
+
+1 
+2 
+3 
+4 
+5 
+6 
+
+BI-RADS Assessment Categories 
+Mammography: incomplete - needs additional imaging and/or prior 
+mammograms for comparison 
+US and MRI: incomplete - needs additional imaging evaluation 
+Negative 
+Benign 
+Probably benign 
+Suspicious  
+Highly suspicious of malignancy 
+Known biopsy-proven malignancy 
+
+Table 2. Synoptic Breast Imaging Guideline (Summary)  
+
+1.  Patient Identification: 
+
+2.  Clinical Indication: 
+
+3.  Examination(s) performed: 
+
+4.  Prior studies for comparison: 
+5.  Breast density(1):      
+
+a: The breasts are almost entirely fatty          
+b: There are scattered areas of fibroglandular tissue density       
+c: The breasts are heterogeneously dense, which may obscure small masses 
+        d: The breasts are extremely dense, which lowers the sensitivity of mammography 
+
+6.  Number of significant imaging lesions: 
+
+  7.   Lesion number*: 
+
+ 8.    Side: 
+
+ 9.    Site: 
+
+10.  Distance from nipple (mm) and   
+       modality used for measurement: 
+11.  Mammographic characteristics: 
+
+12.  Ultrasound characteristics: 
+
+13.  Characteristics on other imaging                        
+       modalities (if applicable): 
+14.  Size (three planes in mm), modality      
+       used for measurement: 
+15.  Correlation with reason for referral: 
+
+16.  Imaging diagnosis/Differential diagnosis: 
+
+17.   BI-RADS庐 Assessment Category(1) : 
+
+18.  Biopsy recommended/performed,   
+       guidance modality, needle gauge: 
+19. Marker clip inserted:  
+      Manufacturer and shape:  
+      Position relative to lesion site:  
+ 20. Conclusion & management recommendations: 
+
+Synoptic Breast Imaging Report Guideline 
+漏 The Royal Australian and New Zealand College of Radiologists庐 
+August 2023 
+
+Page 2 of 5 
+
+ 
+ 
+ 
+ 
+Guide to Using the Synoptic Breast Imaging Summary 
+
+1.  Patient Identification:  
+2.  Clinical indication and relevant previous history, including family history:  
+
+eg past history of breast cancer, family history of breast/ovarian cancer, previous biopsy, 
+screening, right breast lump, nipple discharge, breast pain. 
+The reason for the examination should be included on the referral. Further information can 
+also be obtained from the woman. This should prompt the radiologist to correlate findings with 
+any clinical signs/symptoms, even if the findings relate to normal breast tissue, fatty lobule, 
+etc. 
+
+3.  Examination(s) performed: list techniques used, eg 2D mammography, tomosynthesis, 
+
+coned views, magnification views +/- ultrasound (US) breast(s) +/- axilla, contrast enhanced 
+subtracted mammography (CESM), contrast enhanced MRI, PET 
+
+4.  Prior studies for comparison: type(s), date(s), or nil. 
+5.  Breast Density: BI-RADs (state whether qualitative or quantitative). 
+6.  Number of significant imaging lesions: a significant lesion is an abnormality detected on 
+
+the clinical examination or breast imaging that requires further investigation.  
+
+7.  NB. Axillary nodes: If abnormal axillary node(s) are present, these should be treated as a 
+
+lesion and given a lesion number. 
+
+8.  Lesion No: * repeat the descriptive details for each significant lesion, suggest lesions be 
+listed underneath one another in separate paragraphs rather than across the page in 
+columns. 
+
+9.  Side: 
+10.  Site: use quadrant, central, upper, lower, medial, lateral, axilla, +/- o鈥檆lock position, or more 
+
+than one.  
+
+11.  Distance from nipple: mm rather than cm for consistent data recording. State modality used 
+
+for measurement (eg US, mammography). 
+
+12.  Lesion characteristics: on imaging modalities used (mammography, US, MRI, CESM) 
+using BI-RADS lexicon. If modality performed but lesion not seen state 鈥渘ot seen鈥?
+
+13.  Size: give measurements in 3 dimensions using millimetres and modality you consider most 
+
+accurate (state modality used). 
+
+14.  Correlation with reason for referral: state if the imaging finding is related to reason for 
+referral, eg if a palpable mass is present does the lesion seen correlate with the palpable 
+mass?       
+
+15.  NB. The Triple Test should always be applied: if there is a palpable finding or symptom 
+and the imaging is negative:  State under clinical indication: palpable lump/thickening/nipple 
+discharge etc; Number of significant imaging findings = Nil; Further management should 
+depend on the level of clinical concern. 
+The most concerning finding, whether clinical, or present on only one of the imaging     
+modalities should always be acted upon and determine the management recommendation. 
+
+16.  Imaging diagnosis/differential diagnosis:  
+17.  BI-RADS Assessment Category: as per table 1 above (ref ACR BIRADS庐(1)).    
+18.  Biopsy recommended/performed: Yes/No.  State if biopsy recommended or if already 
+performed state type of biopsy, needle gauge, no of samples taken. If relevant include 
+statement 鈥淭he lack of imaging findings does not preclude biopsy of any clinically suspicious 
+area.鈥?
+
+19.  Marker clip: state whether a clip was inserted or not, manufacturer and shape of marker, and 
+
+if clip lies >10mm from the lesion site give estimated displacement in mm. 
+
+20.  Distance between ipsilateral lesions: in cases where there is more than one suspicious 
+
+lesion per breast, a measurement of the greatest distance between the two farthest lesions 
+may be helpful for patient management. 
+
+21.  Conclusion & management recommendations: see paragraph on concordance between 
+
+BI-RADS庐 Assessment and management recommendations.  
+
+Synoptic Breast Imaging Report Guideline 
+漏 The Royal Australian and New Zealand College of Radiologists庐 
+August 2023 
+
+Page 3 of 5 
+
+ 
+ 
+ 
+ 
+Table 3. Assessment Categories and Management Recommendations(1)  
+
+Management 
+
+Comment 
+
+BI-RADS Assessment 
+Category 
+0: incomplete, need 
+additional imaging 
+evaluation  
+1: Negative (normal    
+     exam) 
+
+2: Benign (one or more  
+     benign findings have   
+     been described in the    
+     report) 
+3: Probably benign  
+
+Recall for additional imaging 
+and/or comparison with prior 
+studies 
+Routine follow-up/screening if 
+clinically indicated 
+
+Routine follow-up/screening if 
+clinically indicated 
+
+Short interval follow-up  
+(6 month) 
+
+4: Suspicious 
+
+Tissue diagnosis 
+
+5: Highly suggestive of    
+    malignancy 
+6: Known biopsy-proven  
+    malignancy 
+
+Surgical excision when clinically 
+appropriate 
+
+This category should rarely need to 
+be used 
+
+ NB If there is a clinically concerning 
+finding- the triple test should be 
+applied 
+
+In Australia and New Zealand this 
+category is rarely used as needle 
+biopsy is usually performed to 
+confirm benignity if there is any 
+diagnostic uncertainty 
+Where needle biopsy is considered 
+indicated based on imaging findings, 
+a BIRADS 4 or 5 classification should 
+be used 
+
+When reporting the classification, both the number and the description of the classification should be 
+stated, for example, 鈥楤IRADS 2: Benign findings鈥?or 鈥楤IRADS 3: Indeterminate/equivocal findings鈥?
+
+Concordance between Assessment and Management(9) 
+
+The most concerning lesion should determine the overall management recommendation for the 
+patient. There will be circumstances in which the management recommendation may appear 
+discordant with the BI-RADS assessment category: 
+
+eg: no imaging findings in patient with a palpable lump: 
+Further management should depend on the level of clinical concern. 
+Other examples: ruptured implant but no findings of malignancy: Benign BIRADS category 2 
+assessment with management recommendation for surgical referral to treat the ruptured implant 
+Abscess: Benign BIRADS category 2 but management recommendation for antibiotic 
+therapy/drainage. 
+
+鈥淭he correct approach to reporting for all seemingly discordant interpretive scenarios is that  
+a) the assessment category should reflect the imaging findings of the case  
+b) a concordant management recommendation should be provided for this assessment, but  
+c) an additional sentence should recommend the additional (apparently discordant) management 
+appropriate for the scenario.  
+This approach provides the flexibility in reporting to allow for both concordant and discordant 
+components of management to be associated with the imaging-appropriate assessment(1).鈥?
+
+Cited from: ACR BI-RADs Atlas 5th Edition(1), p 339. 
+
+Synoptic Breast Imaging Report Guideline 
+漏 The Royal Australian and New Zealand College of Radiologists庐 
+August 2023 
+
+Page 4 of 5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.  ACKNOWLEDGEMENTS 
+
+Membership of the Synoptic Breast Imaging Guideline Working Group: 
+
+A/Prof Michelle Reintals (Chair) 
+Dr Nalini Bhola 
+Dr Manish Jain 
+Dr Jill Evans 
+Dr Glyn Thomas 
+Dr Peter Downey 
+Dr Helen Frazer 
+A/Prof Donna Taylor  
+
+4.  REFERENCES 
+
+1. D'Orsi C, Sickels EA, Mendelson EB, Morris ET et al. ACR BI-RADS庐 Atlas, Breast Imaging and 
+Reporting Data System. 5th Edition ed. Reston, VA: American College of Radiology; 2013. 
+2. Marcovici PA, Taylor GA. Journal Club: Structured radiology reports are more complete and more 
+effective than unstructured reports. American journal of roentgenology. 2014;203(6):1265-71. 
+3. Renshaw AA, Mena-Allauca M, Gould EW, Sirintrapun SJ. Synoptic Reporting: Evidence-Based 
+Review and Future Directions. JCO Clinical Cancer Informatics. 2018 (2):1-9. PubMed PMID: 
+30652566. 
+4. Schwartz LH, Panicek DM, Berk AR, Li Y, Hricak H. Improving Communication of Diagnostic 
+Radiology Findings through Structured Reporting. Radiology. 2011;260(1):174-81. PubMed PMID: 
+21518775. 
+5. Australia C. Synoptic Breast Imaging Report-update 2007 [cited 2020 14 Nov ]. Available from: 
+https://http://www.canceraustralia.gov.au/publications-and-resources/cancer-australia-
+publications/synoptic-breast-imaging-report-update. 
+6. Burnside ES, Sickles EA, Bassett LW, Rubin DL, Lee CH, Ikeda DM, et al. The ACR BI-RADS 
+experience: learning from history. J Am Coll Radiol. 2009;6(12):851-60. PubMed PMID: 19945040. 
+eng. 
+7. Spak DA, Plaxco JS, Santiago L, Dryden MJ, Dogan BE. BI-RADS庐 fifth edition: A summary of 
+changes. Diagnostic and Interventional Imaging. 2017 2017/03/01/;98(3):179-90. 
+8. Radiology ACo. ACR BI-RADS Atlas 5th Edition Quick Reference Guide poster [pdf]. American 
+College of Radiology;  [cited 2020 14 Nov]. Free BIRADS Reference Guide. Available from: 
+https://http://www.acr.org/Clinical-Resources/Reporting-and-Data-Systems/Bi-Rads. 
+9. D'Orsi CJ. ACR BI-RADS Atlas: Breast Imaging Reporting and Data System; Mammography, 
+Ultrasound, Magnetic Resonance Imaging, Follow-up and Outcome Monitoring, Data Dictionary: ACR, 
+American College of Radiology; 2013. 
+
+Synoptic Breast Imaging Report Guideline 
+漏 The Royal Australian and New Zealand College of Radiologists庐 
+August 2023 
+
+Page 5 of 5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+

@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker-compose.override.yml
+
+# Database
+*.db
+*.sqlite3
+data/mammocopilot.db
+
+# Backend local storage (uploaded files)
+backend/local_storage/
+
+# AutoDL temp
+.autodl/
+
+# Output / inference artifacts
+output/
+
+# Alembic
+alembic/versions/*.pyc
+
+# Model weights (large files)
+models/checkpoints/
+models/weights/
+
+# Data
+data/ddsm_gray_600/
+data/ddsm_flatten/
+data/inbreast/
+data/*.tar.gz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Test outputs
+test-results/
+.pytest_cache/
+
+# Node (frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.cache/
+
+# OpenCode
+.opencode/node_modules/

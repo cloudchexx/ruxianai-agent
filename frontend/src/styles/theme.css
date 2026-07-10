@@ -1,0 +1,187 @@
+/* ─── Light mode (default) ──────────────────────────────────────────────── */
+:root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #f1f5f9;
+  --bg-inset: #e2e8f0;
+
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+
+  --border-color: #e2e8f0;
+  --border-subtle: #f1f5f9;
+
+  --accent-bg: #eff6ff;
+  --accent-text: #1d4ed8;
+  --accent-border: #bfdbfe;
+
+  --success-bg: #f0fdf4;
+  --success-text: #15803d;
+  --success-border: #bbf7d0;
+
+  --warning-bg: #fefce8;
+  --warning-text: #a16207;
+  --warning-border: #fef08a;
+
+  --danger-bg: #fef2f2;
+  --danger-text: #b91c1c;
+  --danger-border: #fecaca;
+
+  --accent: #3b82f6;
+  --danger: #ef4444;
+  --warning: #eab308;
+  --success: #22c55e;
+
+  --sidebar-width: 20rem;
+}
+
+/* ─── Dark mode ─────────────────────────────────────────────────────────── */
+.dark {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --bg-inset: #475569;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --border-color: #334155;
+  --border-subtle: #1e293b;
+
+  --accent-bg: #1e3a5f;
+  --accent-text: #93c5fd;
+  --accent-border: #1e40af;
+
+  --success-bg: #14532d40;
+  --success-text: #86efac;
+  --success-border: #166534;
+
+  --warning-bg: #713f1240;
+  --warning-text: #fde68a;
+  --warning-border: #854d0e;
+
+  --danger-bg: #7f1d1d40;
+  --danger-text: #fca5a5;
+  --danger-border: #991b1b;
+
+  --accent: #60a5fa;
+  --danger: #f87171;
+  --warning: #facc15;
+  --success: #4ade80;
+}
+
+/* ─── Theme utility classes ─────────────────────────────────────────────── */
+
+/* Backgrounds */
+.bg-primary {
+  background-color: var(--bg-primary);
+}
+.bg-secondary {
+  background-color: var(--bg-secondary);
+}
+.bg-tertiary {
+  background-color: var(--bg-tertiary);
+}
+.bg-inset {
+  background-color: var(--bg-inset);
+}
+
+/* Text */
+.text-primary {
+  color: var(--text-primary);
+}
+.text-secondary {
+  color: var(--text-secondary);
+}
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Borders */
+.border-default {
+  border-color: var(--border-color);
+}
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+/* Dividers — works with Tailwind's divide-y, divide-x */
+.divide-default > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--border-color);
+}
+
+/* Semantic backgrounds for alert banners, info boxes */
+.bg-accent {
+  background-color: var(--accent-bg);
+}
+.text-accent {
+  color: var(--accent-text);
+}
+.border-accent {
+  border-color: var(--accent-border);
+}
+
+.bg-success {
+  background-color: var(--success-bg);
+}
+.text-success {
+  color: var(--success-text);
+}
+.border-success {
+  border-color: var(--success-border);
+}
+
+.bg-warning {
+  background-color: var(--warning-bg);
+}
+.text-warning {
+  color: var(--warning-text);
+}
+.border-warning {
+  border-color: var(--warning-border);
+}
+
+.bg-danger {
+  background-color: var(--danger-bg);
+}
+.text-danger {
+  color: var(--danger-text);
+}
+.border-danger {
+  border-color: var(--danger-border);
+}
+
+/* ─── Viewer-specific: always pure black background ────────────────────── */
+.viewer-bg {
+  background-color: #000;
+}
+.viewer-border {
+  border-color: #1e293b;
+}
+.dark .viewer-border {
+  border-color: #334155;
+}
+
+/* ─── Smooth transitions for theme switching ────────────────────────────- */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition: background-color 0.3s ease, color 0.2s ease, border-color 0.25s ease !important;
+}
+
+/* ─── Scrollbar in dark mode ──────────────────────────────────────────── */
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* ─── Selection colors ────────────────────────────────────────────────── */
+::selection {
+  background-color: var(--accent);
+  color: #fff;
+}
